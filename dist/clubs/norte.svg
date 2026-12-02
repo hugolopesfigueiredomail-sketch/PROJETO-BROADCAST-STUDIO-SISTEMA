@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Norte Unido">
+  <defs>
+    <clipPath id="nor-shield">
+      <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#nor-shield)">
+    <rect width="200" height="220" fill="#E11D2E" />
+    <path d="M-20 168 L220 48 V112 L-20 232 Z" fill="#0B0C0F" opacity="0.9" />
+    <path d="M-20 148 L220 28" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3" />
+    <path d="M0 0 H200 V58 H0 Z" fill="#0B0C0F" opacity="0.55" />
+    <path d="M100 20 L106.5 37 L124 37.8 L110.4 48.6 L115 66 L100 56 L85 66 L89.6 48.6 L76 37.8 L93.5 37 Z" fill="#FFFFFF" />
+  </g>
+  <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" />
+  <text x="100" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="1" fill="#FFFFFF">NOR</text>
+  <text x="100" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#FFC9CD">UNIDO</text>
+</svg>

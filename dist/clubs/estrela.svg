@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Estrela do Sul">
+  <defs>
+    <clipPath id="esu-shield">
+      <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#esu-shield)">
+    <rect width="200" height="220" fill="#12141A" />
+    <path d="M0 150 H200 V220 H0 Z" fill="#FFC247" opacity="0.1" />
+    <circle cx="100" cy="92" r="62" fill="#FFC247" opacity="0.08" />
+    <path d="M100 44 L109.4 78.6 L138 76 L115.2 87.5 L123.5 120 L100 100 L76.5 120 L84.8 87.5 L62 76 L90.6 78.6 Z" fill="#FFC247" stroke="#FFC247" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" fill="none" stroke="#FFC247" stroke-width="6" />
+  <text x="100" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="1" fill="#FFC247">ESU</text>
+  <text x="100" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#F4E3B2">DO SUL</text>
+</svg>

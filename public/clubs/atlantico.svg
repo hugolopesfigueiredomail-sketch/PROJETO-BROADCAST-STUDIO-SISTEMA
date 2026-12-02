@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Atlântico FC">
+  <defs>
+    <clipPath id="atl-shield">
+      <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#atl-shield)">
+    <rect width="200" height="220" fill="#1447F0" />
+    <path d="M-20 148 Q30 126 80 148 T200 148 V220 H-20 Z" fill="#FFFFFF" opacity="0.16" />
+    <path d="M-20 170 Q30 148 80 170 T200 170 V220 H-20 Z" fill="#FFFFFF" opacity="0.11" />
+    <path d="M-20 192 Q30 170 80 192 T200 192 V220 H-20 Z" fill="#FFFFFF" opacity="0.07" />
+    <rect width="200" height="56" fill="#FFFFFF" opacity="0.09" />
+    <path d="M0 34 H200" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" />
+  </g>
+  <path d="M100 6 L188 34 V120 C188 168 150 202 100 216 C50 202 12 168 12 120 V34 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" />
+  <text x="100" y="116" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1" fill="#FFFFFF">ATL</text>
+  <text x="100" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="7" fill="#C7D6FF">FC</text>
+</svg>
